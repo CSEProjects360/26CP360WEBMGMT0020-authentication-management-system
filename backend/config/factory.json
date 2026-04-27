@@ -1,0 +1,30 @@
+{
+  "projectName": "authentication-management-system",
+  "template": "management",
+  "projectCategory": {
+    "id": "security",
+    "displayName": "Cyber Security Project",
+    "description": "Authentication, authorization, audit, monitoring, threat detection, and access-control projects."
+  },
+  "stack": {
+    "id": "html-nestjs",
+    "displayName": "HTML + Tailwind + NestJS",
+    "frontend": "html-tailwind",
+    "frontendDisplayName": "HTML + Tailwind",
+    "backend": "nestjs",
+    "starter": "html-nestjs-starter",
+    "status": "implemented"
+  },
+  "database": {
+    "id": "sqlite",
+    "displayName": "SQLite",
+    "typeormType": "sqlite",
+    "driverPackage": "sqlite3",
+    "dockerService": null,
+    "dockerImage": null,
+    "defaultPort": 0,
+    "hostPort": 0,
+    "status": "implemented"
+  },
+  "generatedAt": "2026-04-27T02:00:58.776Z"
+}

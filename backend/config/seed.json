@@ -1,0 +1,485 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Authentication Identities",
+    "Authentication Access Requests",
+    "Authentication Devices",
+    "Authentication Incidents",
+    "Authentication Audit Logs"
+  ],
+  "departments": [
+    "Security Admin",
+    "Access Manager",
+    "Compliance Officer",
+    "System Auditor"
+  ],
+  "records": [
+    {
+      "title": "Authentication Incident Alert",
+      "description": "Identity Code: AI-2026-0001 | Name: Aarav Sharma | Category: Authentication Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Authentication Audit Log Review",
+      "description": "Identity Code: AI-2026-0002 | Name: Diya Patel | Category: Authentication Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Authentication Threat Signal",
+      "description": "Identity Code: AI-2026-0003 | Name: Rohan Mehta | Category: Authentication Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Authentication Access Request",
+      "description": "Identity Code: AI-2026-0004 | Name: Ananya Rao | Category: Authentication Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Authentication Incident Alert",
+      "description": "Identity Code: AI-2026-0005 | Name: Kabir Singh | Category: Authentication Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Authentication Audit Log Review",
+      "description": "Identity Code: AI-2026-0006 | Name: Isha Nair | Category: Authentication Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Authentication Threat Signal",
+      "description": "Identity Code: AI-2026-0007 | Name: Arjun Verma | Category: Authentication Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Authentication Access Request",
+      "description": "Identity Code: AI-2026-0008 | Name: Meera Iyer | Category: Authentication Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Authentication Incident Alert",
+      "description": "Identity Code: AI-2026-0009 | Name: Vivaan Joshi | Category: Authentication Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Authentication Audit Log Review",
+      "description": "Identity Code: AI-2026-0010 | Name: Sara Khan | Category: Authentication Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Authorize Access",
+      "amount": 100,
+      "note": "Authorize Access for authentication system with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Log Incident",
+      "amount": 200,
+      "note": "Log Incident for authentication system with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Review Security Audit",
+      "amount": 300,
+      "note": "Review Security Audit for authentication system with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "AuthenticationIdentity",
+      "plural": "Authentication Identities",
+      "route": "/authentication-identities",
+      "seed": [
+        {
+          "identityCode": "AI-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authentication Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "accessLevel": 14,
+          "department": "Authentication Operations",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "identityCode": "AI-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authentication Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "accessLevel": 21,
+          "department": "Authentication Service",
+          "title": "Authentication Audit Log Review"
+        },
+        {
+          "identityCode": "AI-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authentication Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "accessLevel": 28,
+          "department": "Authentication Review",
+          "title": "Authentication Threat Signal"
+        },
+        {
+          "identityCode": "AI-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authentication Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "accessLevel": 35,
+          "department": "Authentication Support",
+          "title": "Authentication Access Request"
+        },
+        {
+          "identityCode": "AI-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authentication Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "accessLevel": 42,
+          "department": "Authentication Operations",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "identityCode": "AI-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authentication Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "accessLevel": 49,
+          "department": "Authentication Service",
+          "title": "Authentication Audit Log Review"
+        },
+        {
+          "identityCode": "AI-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Authentication Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "accessLevel": 56,
+          "department": "Authentication Review",
+          "title": "Authentication Threat Signal"
+        },
+        {
+          "identityCode": "AI-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Authentication Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "accessLevel": 63,
+          "department": "Authentication Support",
+          "title": "Authentication Access Request"
+        },
+        {
+          "identityCode": "AI-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Authentication Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "accessLevel": 70,
+          "department": "Authentication Operations",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "identityCode": "AI-2026-0010",
+          "name": "Sara Khan",
+          "category": "Authentication Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "accessLevel": 77,
+          "department": "Authentication Service",
+          "title": "Authentication Audit Log Review"
+        }
+      ]
+    },
+    {
+      "name": "AuthenticationAccessRequest",
+      "plural": "Authentication Access Requests",
+      "route": "/authentication-access-requests",
+      "seed": [
+        {
+          "accessRequestCode": "AAR-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authentication Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "requestNo": "AAR-2026-0001",
+          "requestedArea": "Pune",
+          "approvalStatus": "Active",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "accessRequestCode": "AAR-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authentication Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "requestNo": "AAR-2026-0002",
+          "requestedArea": "Mumbai",
+          "approvalStatus": "Pending Review",
+          "title": "Authentication Audit Log Review"
+        },
+        {
+          "accessRequestCode": "AAR-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authentication Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "requestNo": "AAR-2026-0003",
+          "requestedArea": "Bengaluru",
+          "approvalStatus": "Approved",
+          "title": "Authentication Threat Signal"
+        },
+        {
+          "accessRequestCode": "AAR-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authentication Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "requestNo": "AAR-2026-0004",
+          "requestedArea": "Hyderabad",
+          "approvalStatus": "In Progress",
+          "title": "Authentication Access Request"
+        },
+        {
+          "accessRequestCode": "AAR-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authentication Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "requestNo": "AAR-2026-0005",
+          "requestedArea": "Ahmedabad",
+          "approvalStatus": "Closed",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "accessRequestCode": "AAR-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authentication Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "requestNo": "AAR-2026-0006",
+          "requestedArea": "Jaipur",
+          "approvalStatus": "Escalated",
+          "title": "Authentication Audit Log Review"
+        }
+      ]
+    },
+    {
+      "name": "AuthenticationDevice",
+      "plural": "Authentication Devices",
+      "route": "/authentication-devices",
+      "seed": [
+        {
+          "deviceCode": "AD-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authentication Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "deviceType": "Authentication Operations",
+          "location": "Pune",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "deviceCode": "AD-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authentication Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "deviceType": "Authentication Service",
+          "location": "Mumbai",
+          "title": "Authentication Audit Log Review"
+        },
+        {
+          "deviceCode": "AD-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authentication Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "deviceType": "Authentication Review",
+          "location": "Bengaluru",
+          "title": "Authentication Threat Signal"
+        },
+        {
+          "deviceCode": "AD-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authentication Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "deviceType": "Authentication Support",
+          "location": "Hyderabad",
+          "title": "Authentication Access Request"
+        },
+        {
+          "deviceCode": "AD-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authentication Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "deviceType": "Authentication Operations",
+          "location": "Ahmedabad",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "deviceCode": "AD-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authentication Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "deviceType": "Authentication Service",
+          "location": "Jaipur",
+          "title": "Authentication Audit Log Review"
+        }
+      ]
+    },
+    {
+      "name": "AuthenticationIncident",
+      "plural": "Authentication Incidents",
+      "route": "/authentication-incidents",
+      "seed": [
+        {
+          "incidentCode": "AI-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authentication Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "incidentNo": "AI-2026-0001",
+          "severity": "High",
+          "reportedDate": "2026-05-01",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "incidentCode": "AI-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authentication Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "incidentNo": "AI-2026-0002",
+          "severity": "Medium",
+          "reportedDate": "2026-05-02",
+          "title": "Authentication Audit Log Review"
+        },
+        {
+          "incidentCode": "AI-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authentication Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "incidentNo": "AI-2026-0003",
+          "severity": "Low",
+          "reportedDate": "2026-05-03",
+          "title": "Authentication Threat Signal"
+        },
+        {
+          "incidentCode": "AI-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authentication Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "incidentNo": "AI-2026-0004",
+          "severity": "Critical",
+          "reportedDate": "2026-05-04",
+          "title": "Authentication Access Request"
+        },
+        {
+          "incidentCode": "AI-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authentication Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "incidentNo": "AI-2026-0005",
+          "severity": "High",
+          "reportedDate": "2026-05-05",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "incidentCode": "AI-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authentication Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "incidentNo": "AI-2026-0006",
+          "severity": "Medium",
+          "reportedDate": "2026-05-06",
+          "title": "Authentication Audit Log Review"
+        }
+      ]
+    },
+    {
+      "name": "AuthenticationAuditLog",
+      "plural": "Authentication Audit Logs",
+      "route": "/authentication-audit-logs",
+      "seed": [
+        {
+          "auditLogCode": "AAL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Authentication Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "auditNo": "AAL-2026-0001",
+          "eventType": "Authentication Operations",
+          "riskLevel": "High",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "auditLogCode": "AAL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Authentication Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "auditNo": "AAL-2026-0002",
+          "eventType": "Authentication Service",
+          "riskLevel": "Medium",
+          "title": "Authentication Audit Log Review"
+        },
+        {
+          "auditLogCode": "AAL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Authentication Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "auditNo": "AAL-2026-0003",
+          "eventType": "Authentication Review",
+          "riskLevel": "Low",
+          "title": "Authentication Threat Signal"
+        },
+        {
+          "auditLogCode": "AAL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Authentication Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "auditNo": "AAL-2026-0004",
+          "eventType": "Authentication Support",
+          "riskLevel": "Critical",
+          "title": "Authentication Access Request"
+        },
+        {
+          "auditLogCode": "AAL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Authentication Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "auditNo": "AAL-2026-0005",
+          "eventType": "Authentication Operations",
+          "riskLevel": "High",
+          "title": "Authentication Incident Alert"
+        },
+        {
+          "auditLogCode": "AAL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Authentication Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "auditNo": "AAL-2026-0006",
+          "eventType": "Authentication Service",
+          "riskLevel": "Medium",
+          "title": "Authentication Audit Log Review"
+        }
+      ]
+    }
+  ]
+}
